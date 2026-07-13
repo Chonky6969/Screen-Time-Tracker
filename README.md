@@ -1,7 +1,7 @@
 A very lightweight Windows-only screen time tracker that tracks screen time by noting the foreground window using pywin32, SQLite for local data storage, and PySide6 for the UI.
 
 
-Installation instructions: After installing and running the .exe file, look for the dog icon at the right corner of your taskbar with all the icons, or in the expandable "Show hidden icons" (represented by a ^ in the taskbar). The app always sits in the system tray and that is its primary means of access.
+Installation instructions: After installing and running the .exe file, look for the dog icon at the right side of your taskbar with all the icons, or in the expandable "Show hidden icons" (represented by a ^ in the taskbar). The app always sits in the system tray and that is its primary means of access.
 
 
 Tip: Enable "Run on startup" from the bottom of the front page; this allows the app to start up on its own and track screen time without human intervention.
