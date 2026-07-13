@@ -4,4 +4,4 @@ Installation instructions: After installing and running the .exe file, look for 
 
 Tip: Enable "Run on startup" from the bottom of the front page; this allows the app to start up on its own and track screen time without human intervention.
 
-Let me know about potential improvements.
+Head into releases to download the .exe; let me know about potential improvements.
